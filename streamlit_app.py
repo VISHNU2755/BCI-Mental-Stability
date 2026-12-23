@@ -29,11 +29,18 @@ from reportlab.lib.utils import ImageReader
 
 import json
 
+from pathlib import Path
+import json
+
+BASE_DIR = Path(_file_).resolve().parent
+
 def load_config(path):
-    with open(path, "r") as f:
+    with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 
-cfg = load_config("artifacts/config.json")
+CONFIG_PATH = BASE_DIR / "artifacts" / "config.json"
+
+cfg = load_config(CONFIG_PATH)
 
 
 # =========================
