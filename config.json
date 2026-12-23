@@ -1,0 +1,21 @@
+{
+  "features": [
+    "PSD_Alpha",
+    "PSD_Beta",
+    "PSD_Gamma",
+    "DE_Alpha",
+    "DE_Beta",
+    "DE_Gamma",
+    "LDS_Alpha",
+    "LDS_Beta",
+    "LDS_Gamma",
+    "Gender"
+  ],
+  "threshold": 5.013181698902213,
+  "male_avg_MSI": 9.794517021537509,
+  "female_avg_MSI": 9.09036983694693,
+  "ai_tips": {
+    "male": "Maintain regular sleep and moderate stress activities for better mental stability.",
+    "female": "Balanced diet and short meditation sessions can improve mental stability."
+  }
+}
