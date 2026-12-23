@@ -27,10 +27,8 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.units import cm
 from reportlab.lib.utils import ImageReader
 
-import json
 
 from pathlib import Path
-import json
 
 BASE_DIR = Path(_file_).resolve().parent
 
