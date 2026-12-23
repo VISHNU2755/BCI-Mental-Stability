@@ -30,7 +30,7 @@ from reportlab.lib.utils import ImageReader
 
 from pathlib import Path
 
-BASE_DIR = Path(_file_).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent
 
 def load_config(path):
     with open(path, "r", encoding="utf-8") as f:
